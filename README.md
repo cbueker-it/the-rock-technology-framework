@@ -111,13 +111,13 @@ Utilize digital platforms to remove barriers to discovering churches, Christian 
 
 I have designed the ROCK Technology Framework to be adaptable to the unique needs, resources, and ministry objectives of each church or Christian organization. Similar to an IT assessment conducted within a business environment, I encourage churches to evaluate their technological needs across all seven levels before implementing solutions.
 
-Step 1. Assess the existing IT environment across all seven levels.
-Step 2. Identify ministry needs, technical deficiencies, operational risks, and opportunities for improvement.
-Step 3. Determine appropriate solutions based on available resources, budget, and organizational needs.
-Step 4. Prioritize improvements according to their potential impact, urgency, and feasibility.
-Step 5. Develop a structured implementation plan.
-Step 6. Implement appropriate solutions and document changes.
-Step 7. Evaluate effectiveness, gather feedback, and establish ongoing maintenance procedures.
+- Step 1. Assess the existing IT environment across all seven levels.
+- Step 2. Identify ministry needs, technical deficiencies, operational risks, and opportunities for improvement.
+- Step 3. Determine appropriate solutions based on available resources, budget, and organizational needs.
+- Step 4. Prioritize improvements according to their potential impact, urgency, and feasibility.
+- Step 5. Develop a structured implementation plan.
+- Step 6. Implement appropriate solutions and document changes.
+- Step 7. Evaluate effectiveness, gather feedback, and establish ongoing maintenance procedures.
 
 A comprehensive assessment methodology and implementation guide will be developed as part of the ongoing project.
 
