@@ -22,7 +22,7 @@ To equip churches with freely available technical guidance that improves operati
 
 **The Seven Levels**
 
-Level 1: Physical and Network Infrastructure
+**Level 1: Physical and Network Infrastructure**
 
 Establish and document reliable IT infrastructure that supports church operations.
 
@@ -34,7 +34,7 @@ Establish and document reliable IT infrastructure that supports church operation
 - Open-source software and cost-effective technology solutions
 - Power protection and uninterruptible power supplies (UPS)
 
-Level 2: IT Operations and Reliability
+**Level 2: IT Operations and Reliability**
 
 Maintain reliable IT environments through proactive management and structured troubleshooting.
 
@@ -47,7 +47,7 @@ Maintain reliable IT environments through proactive management and structured tr
 - Technical training for staff and volunteers
 
 
-Level 3: Cybersecurity and Digital Stewardship
+**Level 3: Cybersecurity and Digital Stewardship**
 
 Protect the information, systems, and resources entrusted to churches and Christian organizations.
 
@@ -59,7 +59,7 @@ Protect the information, systems, and resources entrusted to churches and Christ
 - Membership and donor data protection
 - Security of audiovisual and connected devices
 
-Level 4: Ministry Technology Systems
+**Level 4: Ministry Technology Systems**
 
 Utilize reliable technology to enhance church services, accessibility, and in-person ministry.
 
@@ -71,7 +71,7 @@ Utilize reliable technology to enhance church services, accessibility, and in-pe
 - Assisted listening systems and accessible multimedia
 - Open-source audiovisual software
 
-Level 5: Communication and Community Engagement
+**Level 5: Communication and Community Engagement**
 
 Utilize digital tools to facilitate meaningful relationships, fellowship, and participation in ministry.
 
@@ -83,7 +83,7 @@ Utilize digital tools to facilitate meaningful relationships, fellowship, and pa
 - Bible study and small group coordination
 - Prayer requests and outreach coordination
 
-Level 6: Artificial Intelligence and Innovation
+**Level 6: Artificial Intelligence and Innovation**
 
 Explore responsible applications of artificial intelligence and emerging technologies for kingdom-building purposes.
 
@@ -95,7 +95,7 @@ Explore responsible applications of artificial intelligence and emerging technol
 - Translation and multilingual ministry resources
 - AI-assisted evangelism and outreach preparation
 
-Level 7: Digital Visibility and Mission Outreach
+**Level 7: Digital Visibility and Mission Outreach**
 
 Utilize digital platforms to remove barriers to discovering churches, Christian communities, and biblical resources.
 
