@@ -1,20 +1,20 @@
 **The ROCK Technology Framework**
 
-ROCK: Reliable Operations for Christ's Kingdom
+**ROCK: Reliable Operations for Christ's Kingdom**
 
-Purpose
+**Purpose**
 
 The ROCK Technology Framework (ROCK Tech) provides a biblically grounded approach to developing reliable, secure, and scalable IT environments within churches and Christian organizations.
 
-Philosophy
+**Philosophy**
 
 Technology is a tool intended to facilitate, augment, and strengthen in-person ministry. It is not designed to become a substitute for Christian fellowship, discipleship, or meaningful relationships.
 
-Vision
+**Vision**
 
 To equip churches with freely available technical guidance that improves operational excellence, removes barriers to ministry, and supports efforts to fulfill the Great Commission.
 
-Biblical Foundation
+**Biblical Foundation**
 
 - Matthew 28:19–20: Jesus commissions His followers to make disciples of all nations, baptizing them and teaching them to observe His commandments.
 - Colossians 3:23: Whatever work we undertake, we should do it wholeheartedly, as though we are working for the Lord.
@@ -140,7 +140,7 @@ Step 7. Evaluate effectiveness, gather feedback, and establish ongoing maintenan
 
 A comprehensive assessment methodology and implementation guide will be developed as part of the ongoing project.
 
-Guiding Principles
+**Guiding Principles**
 
 - Maintain Scripture as the governing biblical foundation.
 - Practice faithful stewardship of technology and organizational resources.
@@ -150,7 +150,7 @@ Guiding Principles
 - Adapt recommendations to the needs and resources of each church.
 - Utilize technology to strengthen rather than replace in-person ministry.
 
-Community Collaboration
+**Community Collaboration**
 
 The ROCK Technology Framework is an ongoing collaborative project.
 
@@ -169,13 +169,13 @@ I encourage contributors to utilize GitHub Discussions, Issues, and Pull Request
 
 Please do not include confidential church information, personal data, credentials, or sensitive network documentation.
 
-Project Status
+**Project Status**
 
 Version 0.1 — Initial framework under active development.
 
 Founded and maintained by Christopher Bueker.
 
-License
+**License**
 
 Unless otherwise noted, the original documentation and educational materials of the ROCK Technology Framework are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
 
@@ -189,7 +189,7 @@ Technology serving ministry. Ministry serving people. Advancing the Great Commis
 
 All the glory to God.
 
-Navigation
+**Navigation**
 
 [`Back to GitHub Profile`](https://www.github.com/cbueker-it)
 
