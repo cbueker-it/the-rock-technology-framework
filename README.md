@@ -150,6 +150,18 @@ I encourage contributors to utilize GitHub Discussions, Issues, and Pull Request
 
 Please do not include confidential church information, personal data, credentials, or sensitive network documentation.
 
+**Alternative Ways to Contribute**
+
+A GitHub account is not required to contribute to the ROCK Technology Framework.
+
+If you prefer not to use GitHub, I welcome your recommendations, technical insights, and constructive feedback through the following channels:
+
+- [SunPath IT, LLC Contact Form](https://www.sunpathit.com/contact/)
+- [IT and Life with CB on X](https://x.com/ITandLifeWithCB)
+
+Feel free to contact me directly with your suggestions. I will review them and incorporate appropriate contributions into the framework.
+
+
 **Project Status**
 
 Version 0.1 — Initial framework under active development.
